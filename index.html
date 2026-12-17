@@ -336,7 +336,7 @@
     <div class="links">
       <a href="index.html" class="active">Home</a>
       <a href="#recently">Recently</a>
-      <a href="playground.html">Playground</a>
+       <!-- <a href="playground.html">Playground</a> -->
     </div>
   </div>
   <div class="social">
@@ -356,24 +356,22 @@
     <h1 class="hero-name" id="heroName"></h1>
   </div>
   <div class="hero-tags">
-    <span>Designer · Researcher · Educator · Gamer</span>
+    <span>Designer · Researcher · Gamer</span>
     <span class="location">📍 Hong Kong · New York </span>
   </div>
 
   <div class="hero-body">
+
     <p>
-      Hi, I'm 雨橦 (Yǔ Tóng), also known as Alison. I study adaptive XR systems within Human Computer Interaction,
-      with a focus on embodied and multimodal interaction and AI. My work explores how
-      immersive environments and tangible interfaces can sense and respond to human rhythm,
-      action, and context, shaping cognition, communication, and emotional experience.
+       Hi, I'm 雨橦 (Yǔ Tóng), also known as Alison.  I am currently a phd student <a href="https://www.polyu.edu.hk/" target="_blank">@ PolyU(HK)</a> in HCI.
+    </p>
+     <p>
+      My research explores how AI can empower people to create and interact with immersive spatial experiences, from XR to games. 
+      I am especially interested in XR authoring, human–AI co-creation, and intelligent systems that adapt to users' intentions and contexts.
     </p>
     <p>
-      I am currently a phd student <a href="https://www.polyu.edu.hk/" target="_blank">@ PloyU(HK)</a>,
-      working with HCI and novel interface.
-    </p>
-    <p>
-      I enjoy building hands on prototypes as a way of exploring playful and embodied
-      interaction, often using learning contexts to study cognitive and emotional development.
+      Beyond my research, I enjoy building hands-on prototypes to explore new forms of embodied interaction, particularly in learning and creative contexts. 
+      My design practice spans educational platforms, games, and playful interactive experiences, with work recognized by awards including the Red Dot Design Award.
     </p>
   </div>
 </main>
@@ -384,17 +382,18 @@
 
     <div class="recently-item">
       <span class="date">Sep 2026</span>
-      <span>Co-first author paper K-Advisor accepted to ICWL 2026 🎉</span>
+      <span>Co-first author paper <span class="highlight">K-Advisor</span> accepted to ICWL 2026 🎉</span>
     </div>
 
     <div class="recently-item">
       <span class="date">Aug 2026</span>
-      <span>Officially joined <span class="highlight">Hong Kong PolyU</span> as a PhD researcher in CS-HCI 🌟</span>
+      <span>Officially joined <span class="highlight"><a href="https://www.polyu.edu.hk/comp/people/research-staff-and-students/" target="_blank">Hong Kong PolyU</a></span> as a PhD researcher in CS-HCI 🌟</span>
     </div>
+
 
     <div class="recently-item">
       <span class="date">Jun 2026</span>
-      <span>I3D <span class="highlight">extended abstract</span> is now available in the ACM Digital Library</span>
+      <span>I3D <span class="highlight"><a href="https://doi.org/10.1145/3807895.3807932" target="_blank">extended abstract</a></span> is now available in the ACM Digital Library</span>
     </div>
 
     <div class="recently-item">
@@ -404,15 +403,14 @@
 
     <div class="recently-item">
       <span class="date">May 2026</span>
-      <span><span class="highlight">Presented poster<span class="preview"><img src="images/Rec/I3D.png" alt="I3D"></span></span> at I3D 2026 in San Francisco 🎉</span>
+      <span><span class="highlight">Presented poster<span class="preview"><img src="images/Rec/I3D poster.JPG" alt="I3D"></span></span> at I3D 2026 in San Francisco 🎉</span>
     </div>
 
     <div class="recently-item">
       <span class="date">May 2026</span>
-      <span><span class="highlight">Climbit<span class="preview"><img src="images/Rec/Climbit.JPG" alt="Climbit"></span></span> was on display at Anthropic's <span class="highlight">Code with Claude</span> event in SF — such a full-circle moment 🤍</span>
+      <span><span class="highlight">Climbit<span class="preview"><img src="images/Rec/Climbit in CC.jpeg" alt="Climbit in Claude"></span></span> was on display at Anthropic's <span class="highlight">Code with Claude<span class="preview"><img src="images/Rec/CC.jpeg" alt="Code with Claude"></span></span> event in SF — such a full-circle moment 🤍</span>
     </div>
-
-  </div>
+      </div>
 
   <details class="archive">
     <summary>Archive</summary>
@@ -452,7 +450,7 @@
   <div class="footer-links">
     <a href="index.html" class="active">Home</a>
     <a href="#recently">Recently</a>
-    <a href="playground.html">Playground</a>
+     <!-- <a href="playground.html">Playground</a> -->
   </div>
 </footer>
 
@@ -472,7 +470,7 @@
   wrapper.classList.add('show-avatar');
 
   // 滚动时动态切换 active
-  const sections = ['recently', 'playground'];
+  const sections = ['recently'];
   const navLinks = document.querySelectorAll('nav .links a');
 
   window.addEventListener('scroll', () => {
